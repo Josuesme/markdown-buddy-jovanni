@@ -1,4 +1,4 @@
-> **AI Assistance Declaration:** I used ChatGPT (GPT-6, December 16, 2026) for documentation structure, Markdown wording, sample R-code design suggestions, and reflection prompts. The complete prompt record appears in `AI_Prompts.md`. Execution and GitHub preview require independent verification in RStudio/Posit Cloud and GitHub. All final calculations must be run and verified by the student. I am responsible for the accuracy and originality of this work.
+> **AI Assistance Declaration:** I used ChatGPT (GPT-6, December 16, 2026) for documentation structure, Markdown wording, sample R-code design suggestions, and reflection prompts. The complete prompt record appears in `AI_Prompts.md`. The R Markdown report was rendered locally on December 16, 2026; the submitted HTML contains the computed table, plot, and passing aggregation check. GitHub preview and the student's final review remain separate checks. I am responsible for the accuracy and originality of this work.
 
 # Retail Sales Analysis with R
 
@@ -79,7 +79,7 @@ The summary provides `transactions`, `units_sold`, and `net_sales` by category. 
 
 ## R Markdown preview
 
-Open `Sales_Analysis.Rmd` in RStudio and choose **Knit**. It generates an HTML report containing a data preview, category summary, labeled bar plot, and limitations. This report has not been independently knitted in this delivery environment, which does not include R; verify locally before submitting.
+Open `Sales_Analysis.Rmd` in RStudio and choose **Knit**. It generates an HTML report containing a data preview, category summary, labeled bar plot, and limitations. The report was knitted locally with R 4.6.2 on December 16, 2026. Its generated HTML was inspected and includes computed totals, a category bar chart, and a successful validation message. The student should still visually inspect the report and the GitHub preview.
 
 ## Limitations
 
@@ -97,4 +97,4 @@ Educational example. Code and text may be reused for learning with attribution t
 - **Tool:** ChatGPT (GPT-6), December 16, 2026.
 - **Main prompts:** Asked for a professional README structure for an R retail analysis; refined it to include installation, usage, data dictionary, license, and concise headings; requested a Markdown syntax and clarity review; and requested ideas for structuring an R Markdown walkthrough.
 - **Changes after review:** Clarified that data are synthetic, labeled CAD units, distinguished revenue from profit, avoided unsupported business claims, added reproducibility notes and quality checks, and documented limitations.
-- **Verification status:** Local structural checks of the Markdown and code references were completed; R execution, R Markdown knitting, and GitHub preview are **pending student verification**. See `AI_Prompts.md`.
+- **Verification status:** Markdown and code references were structurally checked. The locally rendered HTML was inspected and confirmed to include the expected outputs and a passing validation chunk. **GitHub Markdown preview and final student review** remain to be confirmed. See `AI_Prompts.md`.
