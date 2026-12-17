@@ -10,7 +10,7 @@ AI offered a practical initial outline that helped organize the README around pu
 
 ## 2. What limitations or errors should be checked when using AI-generated Markdown or R documentation?
 
-Markdown can appear correct as raw text but render poorly if code fences, relative links, or tables are broken. R Markdown adds another layer of risk: the prose may describe an output that the script does not generate, or a chunk may fail at knit time. In this project, structural review focused on paired code fences, filenames, headings, declared dependencies, and consistency between R script functions and Rmd examples. Full validation still requires running the script and knitting the `.Rmd` in an R-enabled environment, and checking the GitHub preview after upload.
+Markdown can appear correct as raw text but render poorly if code fences, relative links, or tables are broken. R Markdown adds another layer of risk: the prose may describe an output that the script does not generate, or a chunk may fail at knit time. In this project, structural review focused on paired code fences, filenames, headings, declared dependencies, and consistency between R script functions and Rmd examples. The `.Rmd` has now been knitted locally; the HTML shows a computed category summary, a chart, and a passing aggregation check. I should still check the final GitHub preview and review the report visually.
 
 ## 3. What ethical and professional safeguards should accompany AI-assisted documentation?
 
