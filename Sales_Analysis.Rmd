@@ -8,7 +8,7 @@ output:
     toc_depth: 2
 ---
 
-> **AI Assistance Declaration:** I used ChatGPT (GPT-6, December 16, 2026) for documentation structure, Markdown wording, sample R-code design suggestions, and reflection prompts. The complete prompt record appears in `AI_Prompts.md`. Execution and GitHub preview require independent verification in RStudio/Posit Cloud and GitHub. All final calculations must be run and verified by the student. I am responsible for the accuracy and originality of this work.
+> **AI Assistance Declaration:** I used ChatGPT (GPT-6, December 16, 2026) for documentation structure, Markdown wording, sample R-code design suggestions, and reflection prompts. The complete prompt record appears in `AI_Prompts.md`. The R Markdown file was rendered locally on December 16, 2026; the resulting HTML includes computed results, a plot, and passing validation checks. The student is responsible for confirming the outputs and GitHub preview. I am responsible for the accuracy and originality of this work.
 
 # Purpose
 
@@ -88,4 +88,4 @@ The bar chart compares **simulated** category-level revenue. A higher value is n
 
 # AI Assistance Disclosure
 
-This document was drafted with ChatGPT (GPT-6, December 16, 2026) for organization, wording, and example-code suggestions. The prompts and revisions appear in `AI_Prompts.md`. R execution, notebook knitting, and a human review of results must be completed before submission. All final calculations must be checked by the student.
+This document was drafted with ChatGPT (GPT-6, December 16, 2026) for organization, wording, and example-code suggestions. The prompts and revisions appear in `AI_Prompts.md`. The R Markdown report was knitted locally on December 16, 2026. The generated HTML was inspected: it contains the synthetic data summary, bar chart, and the message `Basic data and aggregation checks passed.` The student should independently check the results and the published Markdown preview before submission.
